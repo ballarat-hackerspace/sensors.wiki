@@ -13,9 +13,9 @@ To access the data stream will require a Spark API token. To get one you need a 
 ```
 $ curl -H "Authorization: Bearer ${API_TOKEN}" \
     https://api.spark.io/v1/events/ballarathackerspace.org.au
-:ok                                                                                 
-                                                                                    
-                                                                                    
+:ok
+
+
 event: ballarathackerspace.org.au/humid
 data: {"data":"44.50","ttl":"60","published_at":"2015-05-09T09:56:44.807Z"}
 
@@ -88,18 +88,12 @@ dewpoint=8.17
 
 #### html
 
-```
 https://data.sparkfun.com/streams/n1qQlYMO4XszWVm3mwEX
-```
 
 #### json
 
-```
 https://data.sparkfun.com/output/n1qQlYMO4XszWVm3mwEX.json
-```
 
 ### csv
 
-```
 https://data.sparkfun.com/output/n1qQlYMO4XszWVm3mwEX.csv
-```
