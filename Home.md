@@ -1,6 +1,6 @@
 # ballarathackerspace sensors
 
-## DHT22 Sparkcore Data Stream
+## DHT22 Sparkcore Live Data Stream
 
 ### Sparkcore account
 
@@ -16,14 +16,14 @@ $ curl -H "Authorization: Bearer ${API_TOKEN}" \
 :ok                                                                                 
                                                                                     
                                                                                     
-event: ballarathackerspace.org.au/humid                                             
-data: {"data":"44.50","ttl":"60","published_at":"2015-05-09T09:56:44.807Z"}                                                         
-                                                                                    
-event: ballarathackerspace.org.au/temp                                              
-data: {"data":"20.60","ttl":"60","published_at":"2015-05-09T09:56:44.807Z"}                                                         
-                                                                                    
-event: ballarathackerspace.org.au/dewpoint                                          
-data: {"data":"8.08","ttl":"60","published_at":"2015-05-09T09:56:45.034Z"}                                                          
+event: ballarathackerspace.org.au/humid
+data: {"data":"44.50","ttl":"60","published_at":"2015-05-09T09:56:44.807Z"}
+
+event: ballarathackerspace.org.au/temp
+data: {"data":"20.60","ttl":"60","published_at":"2015-05-09T09:56:44.807Z"}
+
+event: ballarathackerspace.org.au/dewpoint
+data: {"data":"8.08","ttl":"60","published_at":"2015-05-09T09:56:45.034Z"}
 ```
 
 #### node.js
@@ -80,4 +80,26 @@ eventSource connection opened
 humidity=44.50
 temperature=20.70
 dewpoint=8.17
+```
+
+## Historical Data
+
+### data.sparkfun.com
+
+#### html
+
+```
+https://data.sparkfun.com/streams/n1qQlYMO4XszWVm3mwEX
+```
+
+#### json
+
+```
+https://data.sparkfun.com/output/n1qQlYMO4XszWVm3mwEX.json
+```
+
+### csv
+
+```
+https://data.sparkfun.com/output/n1qQlYMO4XszWVm3mwEX.csv
 ```
