@@ -4,7 +4,7 @@
 
 ### Sparkcore account
 
-To access the data stream will require a Spark API token. To get one you need a Spark account, if you don't already have one please visit https://build.spark.io/signup and create one. Once you have your account and are logged in you can get your API (or reset it if you accidentally put it somewhere public) by clicking on the gear icon at the bottom left of the https://spark.io/build page and your access token will be displayed.
+To access the data stream will require a Spark API token. To get one you need a Spark account, if you don't already have one please visit https://build.spark.io/signup and create one. Once you have your account and are logged in you can get your API (or reset it if you accidentally put it somewhere public) by clicking on the gear icon at the bottom left of the https://build.spark.io/build page and your access token will be displayed.
 
 ### Simple Examples
 
