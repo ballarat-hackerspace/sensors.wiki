@@ -11,7 +11,8 @@ To access the data stream will require a Spark API token. To get one you need a 
 #### curl
 
 ```
-$ curl -H "Authorization: Bearer ${API_TOKEN}" https://api.spark.io/v1/events/ballarathackerspace.org.au
+$ curl -H "Authorization: Bearer ${API_TOKEN}" \
+    https://api.spark.io/v1/events/ballarathackerspace.org.au
 ```
 
 #### node.js
