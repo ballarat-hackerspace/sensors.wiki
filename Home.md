@@ -97,3 +97,7 @@ https://data.sparkfun.com/output/n1qQlYMO4XszWVm3mwEX.json
 ### csv
 
 https://data.sparkfun.com/output/n1qQlYMO4XszWVm3mwEX.csv
+
+### highcharts visualisation
+
+http://sensors.ballarathackerspace.org.au/
